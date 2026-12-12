@@ -30,7 +30,7 @@ const currentYear = document.querySelector("#current-year");
 currentYear.textContent = String(new Date().getFullYear());
 
 /* ---------- CTAs: Explore Demo & Contact Us ---------- */
-const DEMO_URL = "../rewear_system/index.html";
+const DEMO_URL = "../rewear_prototype/index.html";
 const CONTACT_EMAIL = "rewear.wmsu@gmail.com";
 const contactSection = document.querySelector("#contact");
 const contactForm = document.querySelector("#contact-form");

@@ -1311,13 +1311,13 @@ h2,
 
 .platform-collage {
   position: relative;
-  padding-left: clamp(44px, 6vw, 76px);
-  padding-bottom: 12px;
+  width: min(100%, 410px);
+  margin-left: auto;
 }
 
 .platform-arch {
-  margin: 0 0 0 auto;
-  max-width: 410px;
+  margin: 0;
+  width: 100%;
   aspect-ratio: 0.96 / 1;
   overflow: hidden;
   border-radius: 999px 999px 16px 16px;
@@ -1334,32 +1334,40 @@ h2,
 
 .platform-polaroid {
   position: absolute;
-  left: 0;
-  bottom: 22px;
-  width: clamp(164px, 41%, 212px);
+  bottom: 16px;
+  left: -24px;
+  z-index: 2;
+  width: 190px;
+  height: auto;
   margin: 0;
-  padding: 10px 10px 13px;
-  transform: rotate(-4.5deg);
+  padding: 10px 10px 28px;
+  transform: rotate(-4deg);
   border: 1px solid #e5ddd2;
   border-radius: 4px;
-  background: #fdf9f2;
-  box-shadow: 0 16px 34px rgb(58 45 60 / 16%);
+  background: #faf7f2;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
 
 .platform-polaroid img {
+  display: block;
   width: 100%;
-  aspect-ratio: 1.12 / 1;
+  height: 150px;
   border-radius: 2px;
   object-fit: cover;
 }
 
 .platform-polaroid figcaption {
-  margin-top: 9px;
+  position: absolute;
+  right: 8px;
+  bottom: 6px;
+  left: 8px;
+  margin: 0;
   color: #4b3e4d;
   font-family: "Segoe Print", "Bradley Hand", "Lucida Handwriting", Georgia, cursive;
-  font-size: 13px;
-  line-height: 1.25;
+  font-size: 12.5px;
+  line-height: 1.2;
   text-align: center;
+  white-space: nowrap;
 }
 
 /* 2. Middle 3-card benefits row */
@@ -1738,7 +1746,9 @@ h2,
   }
 
   .platform-collage {
-    max-width: 480px;
+    width: min(calc(100% - 24px), 410px);
+    margin-left: 24px;
+    margin-right: auto;
   }
 
   .platform-benefits-grid {
@@ -1783,17 +1793,24 @@ h2,
   }
 
   .platform-collage {
-    padding-left: 28px;
+    width: calc(100% - 20px);
+    margin-left: 20px;
   }
 
   .platform-polaroid {
-    width: 148px;
-    bottom: 10px;
-    padding: 8px 8px 11px;
+    left: -20px;
+    bottom: 12px;
+    width: 154px;
+    padding: 8px 8px 25px;
+  }
+
+  .platform-polaroid img {
+    height: 118px;
   }
 
   .platform-polaroid figcaption {
-    font-size: 11.5px;
+    bottom: 5px;
+    font-size: 11px;
   }
 
   .platform-flow-header {

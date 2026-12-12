@@ -30,23 +30,15 @@ const currentYear = document.querySelector("#current-year");
 currentYear.textContent = String(new Date().getFullYear());
 
 /* ---------- CTAs: Explore Demo & Contact Us ---------- */
-const DEMO_URL = "../rewear_prototype/index.html";
+const DEMO_URL = "https://rewearprototype.vercel.app";
 const CONTACT_EMAIL = "rewear.wmsu@gmail.com";
 const contactSection = document.querySelector("#contact");
 const contactForm = document.querySelector("#contact-form");
 
 document.querySelectorAll("[data-demo-link]").forEach((link) => {
   link.setAttribute("href", DEMO_URL);
-  link.addEventListener("click", (event) => {
-    // Open the demo in a new tab so visitors keep their place on the landing page.
-    event.preventDefault();
-    const demoWindow = window.open(DEMO_URL, "_blank");
-    if (demoWindow) {
-      demoWindow.opener = null;
-    } else {
-      window.location.href = DEMO_URL;
-    }
-  });
+  link.setAttribute("target", "_blank");
+  link.setAttribute("rel", "noopener noreferrer");
 });
 
 document.querySelectorAll("[data-contact-link]").forEach((link) => {
